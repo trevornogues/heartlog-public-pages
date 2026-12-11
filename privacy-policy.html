@@ -24,7 +24,7 @@
         <header class="legal-header">
             <p class="breadcrumb"><a href="/heartlog-public-pages/"><span class="crumb-arrow">&larr;</span> <span class="crumb-wordmark">Heartlog</span></a></p>
             <h1 class="page-title">Privacy Policy</h1>
-            <p class="effective">Last updated: April 7, 2026</p>
+            <p class="effective">Last updated: December 10, 2026</p>
         </header>
 
         <main class="legal-content">
@@ -37,11 +37,20 @@
                 <h3>Account Information:</h3>
                 <p class="indent">Your email address and name when you sign up or sign in.</p>
 
-                <h3>Usage Data:</h3>
-                <p class="indent">Basic app usage events such as login activity and general analytics to help us improve the app experience.</p>
+                <h3>Journal Content:</h3>
+                <p class="indent">What you choose to log in Heartlog: whether you are dating or in a relationship, the people you are seeing or your partner (names, how you met, when you got together, and any details you add), dates, notes, journal entries, reflections, goals, and preferences such as the Amie personality you pick. This is the core of the app and is stored in your account so it is available on your devices.</p>
 
-                <h3>AI Feature Metadata:</h3>
-                <p class="indent">When you interact with the Amie chat feature, we do not store or log the chat messages you send or receive. However, we may collect limited technical metadata related to AI usage, such as token counts, request cost, and latency, to monitor system performance.</p>
+                <h3>Photos:</h3>
+                <p class="indent">If you attach photos to a date, a person, or a note, those photos are uploaded to secure cloud storage linked to your account so they can be shown back to you. Heartlog only accesses photos you choose; it never scans your photo library.</p>
+
+                <h3>Usage and Diagnostics Data:</h3>
+                <p class="indent">App usage events (for example, which screens and features are used, whether onboarding or the app tour was completed or skipped, and which Amie features are tried), a few account attributes such as whether you are dating or in a relationship and which app version you signed up on, and crash reports. We use Google Analytics for Firebase and Firebase Crashlytics for this. These events do not include the text of your journal, notes, or Amie conversations.</p>
+
+                <h3>Purchase Information:</h3>
+                <p class="indent">If you subscribe or buy Amie credits, Apple processes the payment. We never see your payment card details. We use RevenueCat to confirm which purchases are active on your account, which involves your account identifier and purchase history.</p>
+
+                <h3>AI Feature Data (Amie):</h3>
+                <p class="indent">If you use Amie, we store two kinds of data in your account so Amie can be useful across sessions, both of which you can turn off or delete at any time (see Section 4): your <strong>saved conversations</strong> with Amie, and a short list of <strong>memory notes</strong> Amie keeps about your preferences and goals. Separately, we collect limited technical metadata about AI usage, such as token counts, request cost, and latency, to monitor system performance. That metadata never includes the text of your messages.</p>
             </section>
 
             <section>
@@ -51,9 +60,17 @@
                     <li>Provide, maintain, and improve the Heartlog app.</li>
                     <li>Authenticate and manage user accounts.</li>
                     <li>Monitor app performance and ensure stability.</li>
+                    <li>Power Amie's features, when you use them (see Section 4).</li>
+                    <li>Send the reminders and notifications you turn on (see Section 5).</li>
                 </ul>
-                <p>We do not sell, rent, or share your personal data with any third parties.</p>
-                <p>We do not use your personal data to train AI models.</p>
+                <p>We do not sell or rent your personal data, and we do not share it for advertising. We share data only with the service providers that run parts of Heartlog for us, and only what each one needs:</p>
+                <ul>
+                    <li><strong>Google (Firebase and Google Cloud):</strong> account sign-in, database, photo storage, server functions, analytics, and crash reporting.</li>
+                    <li><strong>OpenAI:</strong> generating Amie's responses, only when you use Amie (see Section 4).</li>
+                    <li><strong>RevenueCat and Apple:</strong> processing and verifying purchases.</li>
+                    <li><strong>Expo:</strong> delivering the optional Amie nudge notification (see Section 5).</li>
+                </ul>
+                <p>We may also disclose information if required by law. We do not use your personal data to train AI models.</p>
             </section>
 
             <section>
@@ -66,21 +83,36 @@
             </section>
 
             <section>
-                <h2>4. AI Chat Feature (Amie)</h2>
-                <p>Heartlog's Amie AI chatbot is powered by OpenAI's API.</p>
+                <h2>4. AI Features (Amie)</h2>
+                <p>Heartlog's Amie AI features (chat, relationship check-ins, date and question ideas, reply suggestions, the third-date check-in, and the monthly recap reflection) are powered by OpenAI's API. Amie only runs when you use one of these features; nothing is sent to OpenAI in the background. The personality you choose for Amie (for example, Supportive) only changes the tone of its responses, not what data is used.</p>
                 <p>When you use Amie:</p>
                 <ul>
-                    <li>Your chat messages are transmitted securely to OpenAI for processing so that responses can be generated.</li>
-                    <li>We may include limited contextual information from other parts of the app (such as user journal entries or preferences) to enhance the quality and relevance of responses.</li>
-                    <li>Heartlog does not save, log, or reuse any chat messages or AI responses.</li>
+                    <li>Your messages are transmitted securely to OpenAI for processing so that responses can be generated.</li>
+                    <li>We may include limited contextual information from other parts of the app (such as journal entries, notes about the people you log, dates, and your preferences) to make responses relevant.</li>
                     <li>OpenAI may temporarily retain API data for up to 30 days for abuse detection and monitoring, after which it is deleted.</li>
-                    <li>Data sent to OpenAI via the API is not used to train their models.</li>
+                    <li>Data sent to OpenAI via the API is not used to train their models, and Heartlog never uses your data to train AI models.</li>
                 </ul>
-                <p>By using the Amie chat feature or other AI-powered tools in Heartlog, you acknowledge that your input data will be processed by OpenAI to generate responses as described above.</p>
+
+                <h3>Reply suggestions</h3>
+                <p>If you use "Help me reply," you can share screenshots of a conversation or paste its text. These may include messages written by the other person. Screenshots and pasted text are sent to OpenAI only to generate that set of suggestions. Heartlog does not upload them to storage or save them to your account. Amie may occasionally keep a short memory note about your own preference or decision from that session (for example, that you want to take things slowly), but never the other person's words or anything quoted from the conversation. You can see and delete these like any other memory note. Screenshots are resized on your device before they are sent. Only share conversations you are comfortable having processed this way, and consider removing names, phone numbers, or other details about the other person that Amie does not need.</p>
+
+                <h3>Saved conversations</h3>
+                <p class="indent">By default, your conversations with Amie are saved to your account so you can pick up where you left off. They are stored in the same protected database as the rest of your journal, readable only by you, and are not reviewed by Heartlog staff or used for any purpose other than showing them back to you. We keep at most 50 conversations per account; older ones are removed automatically. You can delete any conversation from the Amie tab, delete all of them, or turn saving off entirely with <em>Save Amie conversations</em> in Settings. When saving is off, nothing is stored and Amie starts fresh each time.</p>
+
+                <h3>Memory notes</h3>
+                <p class="indent">To avoid asking you the same things twice, Amie may keep a small number of short notes about what you have told it, such as a preference ("prefers low-key first dates"), a goal, or a decision. These notes are written in plain language, are never verbatim quotes of your messages, and are instructed to exclude health information. They are limited to 30 notes and roughly 2,400 characters in total, and any note older than six months is deleted automatically. You can see every note, delete individual notes, clear them all, or turn memory off under <em>What Amie remembers</em> in Settings.</p>
+
+                <p>By using Amie, you acknowledge that your input and the context described above will be processed by OpenAI to generate responses. If you prefer that none of your data be sent to OpenAI, you can turn off <em>Enable Amie AI Features</em> in Settings.</p>
             </section>
 
             <section>
-                <h2>5. Weekly Community Polls</h2>
+                <h2>5. Notifications</h2>
+                <p>Most Heartlog reminders (date reminders, reflections, anniversaries, check-ins) are scheduled on your device and never leave it.</p>
+                <p>One optional notification, the <strong>Amie nudge</strong>, is sent from our servers. If you allow notifications and leave Amie nudges on in your notification settings, our servers look at your journal data (for example, an upcoming date or a third date with someone) to decide whether there is something timely for Amie to point out, and send at most one notification per week. This decision is made entirely by rules on our servers; no data is sent to OpenAI for it. To deliver the notification we store a device push token with your account and send the message through Expo's push notification service, which relays it to Apple or Google. You can turn Amie nudges off at any time, and the token is deleted when you delete your account.</p>
+            </section>
+
+            <section>
+                <h2>6. Weekly Community Polls</h2>
                 <p>Heartlog includes an optional weekly poll feature that lets you share a single anonymous response to a fun or reflective question about dating and relationships. Participation is entirely voluntary.</p>
                 <p>Here is exactly how your data is handled if you choose to respond:</p>
                 <ul>
@@ -95,7 +127,7 @@
             </section>
 
             <section>
-                <h2>6. Optional Sharing Features</h2>
+                <h2>7. Optional Sharing Features</h2>
                 <p>Heartlog includes optional features that allow you to create shareable image cards from your data, such as date recap cards and monthly recap summaries. Here is how sharing works:</p>
                 <ul>
                     <li><strong>Entirely user-initiated.</strong> Nothing is ever shared automatically. You must explicitly choose to create and send a shareable card.</li>
@@ -107,14 +139,14 @@
             </section>
 
             <section>
-                <h2>7. Your Rights and Data Control</h2>
+                <h2>8. Your Rights and Data Control</h2>
                 <p>In compliance with GDPR and applicable data protection laws, you have the following rights:</p>
 
                 <h3>Right to Access:</h3>
-                <p class="indent">You can export all your data at any time directly within the app. Go to Settings → Data & Privacy → Export Your Data to download a complete copy of your information in JSON format.</p>
+                <p class="indent">You can export all your data at any time directly within the app. Go to Settings → Data & Privacy → Export Your Data to download a complete copy of your information in JSON format, including any saved Amie conversations and memory notes.</p>
 
                 <h3>Right to Deletion:</h3>
-                <p class="indent">You can permanently delete your account and all associated data at any time directly within the app. Go to Settings → Delete Account. This will irreversibly delete all your profile information, prospects, notes, dates, journal entries, and any poll responses from our systems.</p>
+                <p class="indent">You can permanently delete your account and all associated data at any time directly within the app. Go to Settings → Delete Account. This will irreversibly delete all your profile information, prospects and partner details, notes, dates, journal entries, uploaded photos, saved Amie conversations, Amie memory notes, notification tokens, and any poll responses from our systems. Usage and crash data held by Google Analytics and Crashlytics is not linked to your journal content and is deleted on those services' standard retention schedules.</p>
 
                 <h3>Additional Support:</h3>
                 <p class="indent">For any data-related requests or questions, you may use the in-app features or contact us through the app settings.</p>
@@ -123,12 +155,17 @@
             </section>
 
             <section>
-                <h2>8. Changes to This Policy</h2>
+                <h2>9. Age Requirement</h2>
+                <p>Heartlog is intended for adults aged 18 and over. We do not knowingly collect information from anyone under 18. If you believe a minor has created an account, contact us and we will delete it.</p>
+            </section>
+
+            <section>
+                <h2>10. Changes to This Policy</h2>
                 <p>We may update this Privacy Policy occasionally. Updates will be reflected by the "Last updated" date above. Substantial changes will be communicated within the app or via email when applicable.</p>
             </section>
 
             <section>
-                <h2>9. Contact</h2>
+                <h2>11. Contact</h2>
                 <p>If you have any questions or concerns about this policy, you can contact us at <a href="mailto:heartlogdatingjournal@gmail.com">heartlogdatingjournal@gmail.com</a> or through the Support option in the app's Settings page.</p>
             </section>
 
