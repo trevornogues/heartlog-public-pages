@@ -24,7 +24,7 @@ The support, privacy, and terms URLs are the ones registered in App Store Connec
 ├── styles.css                 # Shared styles (brand tokens at the top)
 ├── assets/
 │   ├── icon.png, favicon.png, og-image.jpg
-│   └── screens/*.jpg          # 640x1056 app screenshots for the landing page
+│   └── screens/*.jpg          # 414x900 full-screen app screenshots for the landing page
 ├── robots.txt, sitemap.xml, llms.txt
 └── .nojekyll
 ```
